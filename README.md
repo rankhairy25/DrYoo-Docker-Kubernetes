@@ -19,7 +19,7 @@ http://localhost:8080
 ## Docker Hub
 
 Image:
-YOUR_DOCKERHUB_USERNAME/dryoo-store:latest
+ranaaboelkhair/dryoo-store:latest
 
 ## Kubernetes
 
