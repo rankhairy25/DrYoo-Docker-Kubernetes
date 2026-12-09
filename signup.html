@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Create Account | Dr.Yoo</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Back to Home</a>
+        </nav>
+        <img src="logo.jpg" alt="Logo" height="50">
+    </header>
+
+    <div class="form-box"
+        style="max-width: 400px; margin: 60px auto; padding: 30px; border: 1px solid #eee; border-radius: 15px; text-align: center;">
+        <h2 style="color: var(--main-pink);">Join Dr.Yoo Family</h2>
+        <p>Create your account </p>
+
+        <form onsubmit="validateSignUp(event)">
+            <input type="text" placeholder="Full Name" required
+                style=" padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px;">
+            <input type="email" placeholder="Email Address" required
+                style="width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px;">
+            <input type="password" placeholder="Password" required
+                style="width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px;">
+            <button type="submit" class="btn" style="width: 100%; padding: 12px; font-weight: bold;">Register</button>
+        </form>
+
+        <p style="margin-top: 15px;">Already have an account? <a href="signin.html"
+                style="color: var(--main-pink);">Sign In</a></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

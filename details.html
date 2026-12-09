@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Product Details | Dr.Yoo</title>
+</head>
+<body>
+    <header>
+        <nav><a href="index.html">Back to Home</a></nav>
+    </header>
+
+    <div style="display: flex; flex-wrap: wrap; padding: 50px; gap: 40px;">
+        <div style="flex: 1; min-width: 300px; text-align: center;">
+            <img src="shimmer.jpg" id="mainImage" style="width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            
+            <div style="display: flex; justify-content: center; gap: 10px; margin-top: 15px;">
+                <img src="shimmer.jpg" style="width: 60px; cursor: pointer; border: 1px solid #ccc;" onclick="changeImg('shimmer.jpg')">
+                <img src="mauve.jpg" style="width: 60px; cursor: pointer; border: 1px solid #ccc;" onclick="changeImg('mauve.jpg')">
+                <img src="pink.jpg" style="width: 60px; cursor: pointer; border: 1px solid #ccc;" onclick="changeImg('pink.jpg')">
+                <img src="pearl.jpg" style="width: 60px; cursor: pointer; border: 1px solid #ccc;" onclick="changeImg('pearl.jpg')">
+            </div>
+        </div>
+
+        <div style="flex: 1; min-width: 300px;">
+            <h1 style="color: var(--main-pink);">Shimmer Dry Oil </h1>
+            <p>High-quality nourishing oils for glowing skin and hair.</p>
+            
+            <h3>Select Fragrance/Color:</h3>
+            <div style="margin-bottom: 20px;">
+                <button class="btn" style="background: #d4af37 !important; color: #333;" onclick="changeImg('shimmer.jpg')">Gold (Olympia)</button>
+                <button class="btn" style="background: #ffc0cb; color: #333;" onclick="changeImg('pink.jpg')">Pink (Strawberry)</button>
+                <button class="btn" style="background: #e5e4e2!important ; color: #333;" onclick="changeImg('pearl.jpg')">Pearl (You are the one)</button>
+                <button class="btn" style="background: #a675d3 !important; color: #333;" onclick="changeImg('Mauve.jpg')">mauve(yara candy)</button>
+            </div>
+
+            <h2>Price: 145 EGP</h2>
+            
+        </div>
+    </div>
+<button class="btn" onclick="orderNow()" style="width: 100%; padding: 15px; font-size: 1.1em;">
+    Order Now 
+</button>
+ 
+     <script src="script.js"></script>
+</body>
+</html>

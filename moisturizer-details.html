@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Cica-Ceramide Moisturizer</title>
+</head>
+<body>
+    <header>
+        <nav><a href="index.html">Back to Home</a></nav></header>
+    <div style="display: flex; flex-wrap: wrap; padding: 50px; gap: 40px;">
+        <div style="flex: 1; text-align: center;">
+            <img src="moisturizer.jpg" id="mainImage" style="width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            <div style="display: flex; justify-content: center; gap: 10px; margin-top: 15px;">
+                <img src="moisturizer.jpg" style="width: 60px; cursor: pointer; border: 1px solid #ccc;" onclick="changeImg('moisturizer.jpg')">
+                <img src="moisturizer2.jpg" style="width: 60px; cursor: pointer; border: 1px solid #ccc;" onclick="changeImg('moisturizer2.jpg')">
+            </div>
+        </div>
+        <div style="flex: 1;">
+            <h1 style="color: var(--main-pink);">Cica-Ceramide Moisturizer</h1>
+            <p>The best medical alternative to international brands for barrier repair.</p>
+            <h2>Price:  80 EGP</h2>
+
+        </div>
+    </div>
+    <button class="btn" onclick="orderNow()" style="width: 100%; padding: 15px; font-size: 1.1em;">
+    Order Now 
+</button>
+   
+     <script src="script.js"></script>
+</body>
+</html>

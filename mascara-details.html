@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Dr.Yoo Mascara</title>
+</head>
+<body>
+    <header>
+        <nav><a href="index.html">Back to Home</a></nav></header>
+    <div style="display: flex; flex-wrap: wrap; padding: 50px; gap: 40px;">
+        <div style="flex: 1; text-align: center;">
+            <img src="mascara.jpg" id="mainImage" style="width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            <div style="display: flex; justify-content: center; gap: 10px; margin-top: 15px;">
+                <img src="mascara.jpg" style="width: 60px; cursor: pointer; border: 1px " onclick="changeImg('mascara.jpg')">
+                <img src="mascara2.jpg" style="width: 60px; cursor: pointer; border: 1px " onclick="changeImg('mascara2.jpg')">
+                <img src="mascara3.jpg" style="width: 60px; cursor: pointer; border: 1px " onclick="changeImg('mascara3.jpg')">
+            </div>
+        </div>
+        <div style="flex: 1;">
+            <h1 style="color: var(--main-pink);">Medical Treatment Mascara</h1>
+            <p>Safe for sensitive eyes. Used for eyelashes and eyebrows.</p>
+            <h2>Price: 85 EGP</h2>
+         
+        </div>
+    </div>
+    <button class="btn" onclick="orderNow()" style="width: 100%; padding: 15px; font-size: 1.1em;">
+    Order Now 
+</button>
+   
+     <script src="script.js"></script>
+</body>
+</html>

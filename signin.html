@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Sign In | Dr.Yoo</title>
+</head>
+<body>
+    <header><nav>
+        <a href="index.html">Back to Home</a>
+    
+    </nav></header>
+    <div class="form-box" style="max-width: 400px; margin: 50px auto; padding: 20px; border: 1px solid #ddd; border-radius: 15px;">
+        <h2 style="color: var(--main-pink); text-align: center;">Sign In</h2>
+    <form onsubmit="validateSignIn(event)">
+        <input type="email" id="email" placeholder="Email" required
+            style="display:block; width:100%; margin-bottom:10px; padding:10px;border-radius: 15px;">
+        <input type="password" id="pass" placeholder="Password" required
+            style="display:block; width:100%; margin-bottom:10px; padding:10px;border-radius: 15px;">
+        <button type="submit" class="btn" style="width:100%; padding:10px;">Sign In</button>
+    </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
