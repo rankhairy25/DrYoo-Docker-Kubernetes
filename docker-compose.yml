@@ -1,0 +1,18 @@
+
+services:
+
+  backend:
+    build:
+      context: ./backend
+    container_name: dryoo-backend
+    expose:
+      - "3000"
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: dryoo-frontend
+    ports:
+      - "8081:80"
+    depends_on:
+      - backend
